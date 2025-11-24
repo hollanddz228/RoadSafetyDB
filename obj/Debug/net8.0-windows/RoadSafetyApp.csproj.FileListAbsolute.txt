@@ -31,6 +31,7 @@ C:\Users\T_abi\Desktop\RoadSafetyDB\RoadSafetyApp\obj\Debug\net8.0-windows\RoadS
 C:\Users\T_abi\Desktop\RoadSafetyDB\RoadSafetyApp\obj\Debug\net8.0-windows\RoadSafetyApp.AssemblyInfoInputs.cache
 C:\Users\T_abi\Desktop\RoadSafetyDB\RoadSafetyApp\obj\Debug\net8.0-windows\RoadSafetyApp.AssemblyInfo.cs
 C:\Users\T_abi\Desktop\RoadSafetyDB\RoadSafetyApp\obj\Debug\net8.0-windows\RoadSafetyApp.csproj.CoreCompileInputs.cache
+C:\Users\T_abi\Desktop\RoadSafetyDB\RoadSafetyApp\obj\Debug\net8.0-windows\RoadSafetyApp.sourcelink.json
 C:\Users\T_abi\Desktop\RoadSafetyDB\RoadSafetyApp\obj\Debug\net8.0-windows\RoadSafe.9E131892.Up2Date
 C:\Users\T_abi\Desktop\RoadSafetyDB\RoadSafetyApp\obj\Debug\net8.0-windows\RoadSafetyApp.dll
 C:\Users\T_abi\Desktop\RoadSafetyDB\RoadSafetyApp\obj\Debug\net8.0-windows\refint\RoadSafetyApp.dll

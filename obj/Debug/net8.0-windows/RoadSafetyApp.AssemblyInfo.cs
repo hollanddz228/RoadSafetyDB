@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("RoadSafetyApp")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+76b73f565799e0cfbe01a3429811b1f423b579d2")]
 [assembly: System.Reflection.AssemblyProductAttribute("RoadSafetyApp")]
 [assembly: System.Reflection.AssemblyTitleAttribute("RoadSafetyApp")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
